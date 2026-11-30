@@ -4104,5 +4104,430 @@
       "reel3": "Placeholder for a post",
       "reel4": "Placeholder for a reel"
     }
+  },
+  {
+    "slug": "malihamehndi",
+    "business": "Maliha’s Mehndi",
+    "wordmark": [
+      "MALIHA’S",
+      "MEHNDI"
+    ],
+    "first_name": "Maliha",
+    "city": "Chicago",
+    "area": "Illinois",
+    "instagram": {
+      "url": "https://www.instagram.com/malihamehndi/",
+      "handle": "malihamehndi",
+      "cta": "Follow @malihamehndi",
+      "button": "DM to Book"
+    },
+    "socials": {
+      "instagram": "https://www.instagram.com/malihamehndi/"
+    },
+    "language": "english",
+    "html_lang": "en-US",
+    "fonts": "boho",
+    "motif": "eucalyptus",
+    "accent": "#A0553A",
+    "colors": {
+      "ivory": "#FAF5EB",
+      "blush": "#EFE0CD",
+      "blush2": "#F6ECDD",
+      "accent": "#9C5338",
+      "accentDark": "#703622",
+      "ink": "#271B11",
+      "muted": "#675546",
+      "deep": "#3B3824",
+      "deep2": "#4B4730",
+      "line": "#B59A5E",
+      "silk": "#E9D5B9",
+      "silkEdge": "#C4A477"
+    },
+    "title": "Bridal, Party & Individual Henna in Chicago | Maliha’s Mehndi",
+    "description": "Maliha’s Mehndi creates bespoke Arabic and Indian henna designs in Chicago using 100% natural henna. Bridal, party, hourly, and individual appointments available. DM to book.",
+    "cta": "DM to Book",
+    "cta_url": "https://www.instagram.com/malihamehndi/",
+    "labels": {
+      "about": "Meet Your Mehndi Artist",
+      "journey": "Booking experience",
+      "journey_nav": "Booking",
+      "words": "Reviews",
+      "work": "Henna work",
+      "more": "",
+      "reels": "Instagram",
+      "review_suffix": ""
+    },
+    "ui": {
+      "aboutNav": "Maliha"
+    },
+    "sticky": [
+      {
+        "label": "DM to Book",
+        "url": "https://www.instagram.com/malihamehndi/"
+      }
+    ],
+    "hero": {
+      "greeting": [
+        "Bespoke",
+        "Mehndi for Your Celebration"
+      ],
+      "eyebrow": "Henna Artist — Chicago, Illinois",
+      "lead": "Arabic and Indian henna artistry for brides, parties, and individual appointments — crafted with natural henna and over 12 years of experience.",
+      "facts": [
+        "12+ years of experience",
+        "100% natural henna",
+        "Arabic & Indian designs"
+      ],
+      "detail_caption": "Clean, crisp lines",
+      "cta2": {
+        "label": "View Henna Work",
+        "url": "#work"
+      }
+    },
+    "pull": {
+      "label": "From Maliha’s Instagram.",
+      "text": "Slowing down is the secret to *clean and crisp mehndi lines.*",
+      "roots_word": "Chicago.",
+      "roots": "Patience and precision always pay off. Bespoke Arabic and Indian mehndi for brides, celebrations and individual appointments."
+    },
+    "about": {
+      "heading": "Hi, I’m *Maliha*",
+      "sub": "Henna artist based in Chicago, Illinois.",
+      "paragraphs": [
+        "Maliha is a Chicago-based henna artist with over 12 years of experience creating beautiful henna using 100% natural henna. She specializes in Arabic and Indian designs, from simple and elegant to intricate, detailed, and unique.",
+        "From bridal mehndi to party henna, individual appointments, and hourly event bookings, every design is created around your occasion and personal style.",
+        "12+ years of experience · 100% natural henna · Arabic and Indian designs · Bridal, party, hourly, and individual services"
+      ],
+      "signature": "Maliha"
+    },
+    "services_section": [
+      {
+        "label": "Signature approach",
+        "navLabel": "Approach",
+        "heading": "The signature *approach.*",
+        "items": [
+          {
+            "title": "12+ years of artistry",
+            "text": "More than 12 years of henna experience."
+          },
+          {
+            "title": "100% natural henna",
+            "text": "Maliha uses 100% natural henna."
+          },
+          {
+            "title": "Arabic & Indian designs",
+            "text": "Designs from simple and elegant to intricate, detailed and unique."
+          },
+          {
+            "title": "Clean, crisp lines",
+            "text": "Linework with attention to every detail."
+          },
+          {
+            "title": "Patience and precision",
+            "text": "Slowing down is part of the craft."
+          },
+          {
+            "title": "Made for the occasion",
+            "text": "Bespoke designs created around your event and personal style."
+          }
+        ]
+      },
+      {
+        "label": "Services",
+        "navLabel": "Services",
+        "heading": "Henna *services.*",
+        "text": "Please send a DM on Instagram to discuss availability, design preferences, location, and booking details.",
+        "items": [
+          {
+            "title": "Bridal Henna",
+            "text": "Bespoke bridal mehndi for weddings and pre-wedding celebrations, with Arabic and Indian-inspired design options.",
+            "image": "svc1.jpg"
+          },
+          {
+            "title": "Party Henna",
+            "text": "Henna for birthdays, celebrations, cultural events, festivals and gatherings.",
+            "image": "svc2.jpg"
+          },
+          {
+            "title": "Individual Appointments",
+            "text": "One-to-one henna appointments for custom designs and personal occasions.",
+            "image": "svc3.jpg"
+          },
+          {
+            "title": "Hourly Henna",
+            "text": "Henna booked by the hour for events and celebrations. Hourly rate, minimum booking, travel fee and guest capacity:",
+            "image": "svc4.jpg",
+            "status": "[CONFIRM WITH CLIENT]"
+          }
+        ]
+      }
+    ],
+    "spotlight": {
+      "label": "A thoughtful detail",
+      "navLabel": "Cones",
+      "heading": "Personalized *Mehndi Cones*",
+      "text": "Personalized mehndi cones featuring the bride and groom’s names can be a thoughtful detail for weddings and celebrations.",
+      "image": "spot.jpg",
+      "alt": "Two palms with detailed henna on a wooden table",
+      "cards": [
+        {
+          "title": "Availability & pricing",
+          "text": "Ask about availability and price.",
+          "status": "[CONFIRM WITH CLIENT]"
+        },
+        {
+          "title": "Flavors & ingredients",
+          "text": "Ask about options and what goes into them.",
+          "status": "[CONFIRM WITH CLIENT]"
+        },
+        {
+          "title": "Order timelines",
+          "text": "Ask how far ahead to order.",
+          "status": "[CONFIRM WITH CLIENT]"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "DM to Enquire",
+          "url": "https://www.instagram.com/malihamehndi/"
+        }
+      ]
+    },
+    "journey_heading": "From first message *to your henna.*",
+    "journey": [
+      {
+        "kicker": "01 · Your message",
+        "title": "Send a DM",
+        "short": "Send a DM",
+        "text": "Message @malihamehndi on Instagram with your event date, location and occasion."
+      },
+      {
+        "kicker": "02 · The design",
+        "title": "Discuss your design",
+        "short": "Your design",
+        "text": "Talk through your design style and requirements. [CONFIRM WITH CLIENT]"
+      },
+      {
+        "kicker": "03 · Your booking",
+        "title": "Confirm your booking",
+        "short": "Your booking",
+        "text": "Confirm your booking details. [CONFIRM WITH CLIENT]"
+      },
+      {
+        "kicker": "04 · The henna",
+        "title": "Your henna appointment",
+        "short": "Your henna",
+        "text": "Your henna, created around your occasion and personal style. [CONFIRM WITH CLIENT]"
+      }
+    ],
+    "reels": {
+      "heading": "Latest on *Instagram.*",
+      "text": "Mehndi work and updates from @malihamehndi.",
+      "note": "The reel plays here on the live site.",
+      "cta": {
+        "label": "Follow @malihamehndi",
+        "url": "https://www.instagram.com/malihamehndi/"
+      },
+      "items": [
+        {
+          "title": "[Placeholder: reel]"
+        },
+        {
+          "title": "[Placeholder: reel]"
+        },
+        {
+          "title": "[Placeholder: post]"
+        },
+        {
+          "title": "[Placeholder: reel]"
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "text": "Client review",
+        "name": "Client reviews to be added — copied word for word from verified sources.",
+        "placeholder": true
+      },
+      {
+        "text": "Client review",
+        "name": "Client reviews to be added — copied word for word from verified sources.",
+        "placeholder": true
+      },
+      {
+        "text": "Client review",
+        "name": "Client reviews to be added — copied word for word from verified sources.",
+        "placeholder": true
+      }
+    ],
+    "looks_heading": "The work, *up close.*",
+    "looks_text": "Arabic and Indian mehndi. [Photo selection to confirm with Maliha]",
+    "looks": [
+      {
+        "tag": "Mehndi",
+        "title": "Floral hand design, deep stain"
+      },
+      {
+        "tag": "Mehndi",
+        "title": "Detailed palms"
+      },
+      {
+        "tag": "Mehndi",
+        "title": "Lace-style backs of hands"
+      },
+      {
+        "tag": "Bridal",
+        "title": "Hands against bridal red"
+      },
+      {
+        "tag": "Mehndi",
+        "title": "Hands and feet"
+      },
+      {
+        "tag": "Mehndi",
+        "title": "Fine bands and florals"
+      },
+      {
+        "tag": "Mehndi",
+        "title": "Swirling feet designs"
+      }
+    ],
+    "faq": {
+      "label": "FAQ",
+      "navLabel": "FAQ",
+      "heading": "Common *questions.*",
+      "items": [
+        {
+          "q": "Where is Maliha based?",
+          "a": "Maliha is based in Chicago, Illinois."
+        },
+        {
+          "q": "Do you offer bridal henna?",
+          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+        },
+        {
+          "q": "Do you offer party henna?",
+          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+        },
+        {
+          "q": "Do you offer individual appointments?",
+          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+        },
+        {
+          "q": "Do you offer hourly henna for events?",
+          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services. Please send a DM to discuss your event."
+        },
+        {
+          "q": "What henna do you use?",
+          "a": "Maliha uses 100% natural henna."
+        },
+        {
+          "q": "Can designs be customized?",
+          "a": "Yes — designs can be tailored to your style, event, and preferences."
+        },
+        {
+          "q": "Do you offer personalized mehndi cones?",
+          "a": "Please send a DM on Instagram to ask about personalized mehndi cones. [CONFIRM WITH CLIENT]"
+        },
+        {
+          "q": "How do I book?",
+          "a": "Please send a DM on Instagram to discuss availability, design preferences, location, and booking details."
+        },
+        {
+          "q": "How much does henna cost?",
+          "a": "Please send a DM for current pricing, travel fees, and package details."
+        },
+        {
+          "q": "What should I do before my henna appointment?",
+          "a": "Please send a DM on Instagram and Maliha will talk you through anything you need to know before your appointment."
+        }
+      ]
+    },
+    "booking": {
+      "label": "Contact",
+      "heading": "Book your *mehndi.*",
+      "intro": "Send a DM on Instagram with your event date, location and occasion. Bridal, party, hourly and individual henna services are available.",
+      "no_form": true,
+      "ctas": [
+        {
+          "label": "DM to Book",
+          "url": "https://www.instagram.com/malihamehndi/"
+        },
+        {
+          "label": "Follow @malihamehndi",
+          "url": "https://www.instagram.com/malihamehndi/"
+        }
+      ],
+      "facts": [
+        "Enquire by Instagram DM",
+        "Chicago, Illinois, USA",
+        "Bridal · Party · Hourly · Individual",
+        "Pricing on enquiry"
+      ],
+      "services": [
+        {
+          "title": "Bridal & party enquiries",
+          "text": "By Instagram DM",
+          "image": "svc1.jpg",
+          "quote": "Share your date, location and occasion."
+        },
+        {
+          "title": "Individual & hourly enquiries",
+          "text": "By Instagram DM",
+          "image": "svc3.jpg",
+          "quote": "Tell Maliha what you have in mind."
+        }
+      ]
+    },
+    "studio_lines": [
+      "Chicago, Illinois, USA",
+      "Bridal · Party · Hourly · Individual",
+      "Instagram DM @malihamehndi"
+    ],
+    "positions": {
+      "hero": "45% 35%",
+      "detail": "50% 50%",
+      "party": "50% 50%",
+      "party-2": "50% 50%",
+      "step1": "50% 50%",
+      "step2": "50% 40%",
+      "step3": "50% 45%",
+      "step4": "50% 45%",
+      "look1": "45% 35%",
+      "look2": "50% 45%",
+      "look3": "50% 45%",
+      "look4": "50% 45%",
+      "look5": "50% 55%",
+      "look6": "50% 45%",
+      "look7": "50% 50%"
+    },
+    "alts": {
+      "hero": "A hand with floral henna, a gold ring and bangle, resting on a mauve sleeve above grass",
+      "detail": "Close-up of detailed henna on a palm",
+      "portrait": "Maliha, henna artist based in Chicago, Illinois",
+      "at-work": "Placeholder for a photo of Maliha applying henna",
+      "party": "Hands with detailed henna against a yellow embroidered outfit",
+      "party-2": "Hands and feet with henna on a wooden floor",
+      "step1": "Hands and feet with henna on a wooden floor",
+      "step2": "Hands with detailed henna against a yellow embroidered outfit",
+      "step3": "Two palms with detailed henna on a wooden table",
+      "step4": "A bride’s hands with henna resting on a red embroidered outfit",
+      "look1": "A hand with floral henna, a gold ring and bangle, resting on a mauve sleeve above grass",
+      "look2": "Two palms with detailed henna on a wooden table",
+      "look3": "Hands with detailed henna against a yellow embroidered outfit",
+      "look4": "A bride’s hands with henna resting on a red embroidered outfit",
+      "look5": "Hands and feet with henna on a wooden floor",
+      "look6": "Close view of lace-style henna on two hands",
+      "look7": "Feet with swirling floral henna designs",
+      "svc1": "A bride’s hands with henna resting on a red embroidered outfit",
+      "svc2": "Hands with detailed henna against a yellow embroidered outfit",
+      "svc3": "A hand with floral henna above grass",
+      "svc4": "Hands and feet with henna",
+      "spot": "Two palms with detailed henna on a wooden table",
+      "reel1": "Placeholder for a reel",
+      "reel2": "Placeholder for a reel",
+      "reel3": "Placeholder for a post",
+      "reel4": "Placeholder for a reel"
+    }
   }
 ]
