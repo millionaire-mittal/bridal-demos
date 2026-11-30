@@ -5,12 +5,12 @@
 <script>if(!/\/$/.test(location.pathname)&&!/\.html$/.test(location.pathname))location.replace(location.pathname+"/"+location.search+location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Bridal, Party &amp; Individual Henna in Chicago | Maliha’s Mehndi</title>
-<meta name="description" content="Maliha’s Mehndi creates bespoke Arabic and Indian henna designs in Chicago using 100% natural henna. Bridal, party, hourly, and individual appointments available. DM to book.">
+<title>Bridal, Eid &amp; Custom Henna in New Jersey | Maliha’s Mehndi</title>
+<meta name="description" content="Maliha’s Mehndi creates intricate bridal henna, Eid designs, glitter henna and custom henna-inspired favors in New Jersey. Follow on Instagram and TikTok or DM to book.">
 <meta name="theme-color" content="#FAF5EB">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bridal, Party &amp; Individual Henna in Chicago | Maliha’s Mehndi">
-<meta property="og:description" content="Maliha’s Mehndi creates bespoke Arabic and Indian henna designs in Chicago using 100% natural henna. Bridal, party, hourly, and individual appointments available. DM to book.">
+<meta property="og:title" content="Bridal, Eid &amp; Custom Henna in New Jersey | Maliha’s Mehndi">
+<meta property="og:description" content="Maliha’s Mehndi creates intricate bridal henna, Eid designs, glitter henna and custom henna-inspired favors in New Jersey. Follow on Instagram and TikTok or DM to book.">
 <meta property="og:url" content="https://bridal-demos.vercel.app/bridal/malihamehndi/">
 <link rel="alternate" hreflang="en-US" href="https://bridal-demos.vercel.app/bridal/malihamehndi/">
 <meta property="og:image" content="https://bridal-demos.vercel.app/bridal/malihamehndi/img/hero.jpg">
@@ -455,6 +455,20 @@ a.f-item:hover{background:var(--blush-2)}
 .spot .btn-ghost .dot::after{background:var(--ivory)}
 .spot .btn-ghost:hover,.spot .btn-ghost:focus-visible{color:var(--ink)}
 .spot .cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.spot + .spot{border-top:1px solid rgba(255,255,255,.18)}
+.spot-cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero .cta-row{flex-wrap:wrap}
+.social{padding:120px 0}
+.so-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.so-col{background:var(--blush-2);padding:34px 32px 36px}
+.so-col h3{font-size:30px;line-height:1.15}
+.so-handle{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin:6px 0 14px}
+.so-text{color:var(--taupe);font-size:15.5px}
+.so-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 28px}
+.so-card{aspect-ratio:9/16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:10px;border:1px solid var(--sage);background:linear-gradient(160deg,var(--blush),var(--ivory))}
+.so-card svg{width:16px;height:16px;color:var(--peach)}
+.so-card b{font-weight:400;font-size:12px}
+.so-card .ph{white-space:normal;font-size:11px;line-height:1.5}
 .faq{padding:110px 0 120px}
 .faq-list{max-width:880px;border-top:1px solid var(--sage)}
 .faq-item{border-bottom:1px solid var(--sage)}
@@ -529,6 +543,10 @@ a.f-item:hover{background:var(--blush-2)}
   .svcs,.faq{padding:80px 0}
   .sv-grid{grid-template-columns:1fr 1fr;gap:16px}
   .i-grid.two{grid-template-columns:1fr}
+  .spot-cards.two{grid-template-columns:1fr}
+  .social{padding:80px 0}
+  .so-grid{grid-template-columns:1fr}
+  .so-col{padding:28px 20px}
   .sv-body{padding:18px 16px 22px}
   .sv-body h3{font-size:21px}
   .spot{padding:90px 0}
@@ -542,14 +560,17 @@ a.f-item:hover{background:var(--blush-2)}
 @media (max-width:520px){ .sv-grid{grid-template-columns:1fr} }
 .nav nav a{white-space:nowrap}
 
+/* long menus: hide the links on mid-size screens so they never push the button off the page */
+@media (max-width:1280px){ .nav nav:has(a:nth-child(9)){display:none} }
+
 </style>
 </head>
 <body>
 <!-- Built by build.py from leads.json. Do not edit by hand: edit the lead and rebuild. -->
 <script>window.SITE = {
  "meta": {
-  "title": "Bridal, Party & Individual Henna in Chicago | Maliha’s Mehndi",
-  "description": "Maliha’s Mehndi creates bespoke Arabic and Indian henna designs in Chicago using 100% natural henna. Bridal, party, hourly, and individual appointments available. DM to book."
+  "title": "Bridal, Eid & Custom Henna in New Jersey | Maliha’s Mehndi",
+  "description": "Maliha’s Mehndi creates intricate bridal henna, Eid designs, glitter henna and custom henna-inspired favors in New Jersey. Follow on Instagram and TikTok or DM to book."
  },
  "brand": {
   "line1": "MALIHA’S",
@@ -571,6 +592,10 @@ a.f-item:hover{background:var(--blush-2)}
    {
     "label": "Instagram",
     "url": "https://www.instagram.com/malihamehndi/"
+   },
+   {
+    "label": "TikTok",
+    "url": "https://www.tiktok.com/@malihamehndi"
    }
   ]
  },
@@ -612,19 +637,23 @@ a.f-item:hover{background:var(--blush-2)}
   "farewell": "See you soon."
  },
  "hero": {
-  "eyebrow": "Henna Artist — Chicago, Illinois",
-  "greetingScript": "Bespoke",
-  "greeting": "Mehndi for Your Celebration",
-  "lead": "Arabic and Indian henna artistry for brides, parties, and individual appointments — crafted with natural henna and over 12 years of experience.",
+  "eyebrow": "Henna Artist — New Jersey",
+  "greetingScript": "Intricate",
+  "greeting": "Henna for Every Celebration",
+  "lead": "Bespoke bridal mehndi, Eid henna, glitter henna and custom henna-inspired favors — created by Maliha in New Jersey.",
   "secondary": "See the work",
   "cta2": {
-   "label": "View Henna Work",
-   "url": "#work"
+   "label": "Watch on TikTok",
+   "url": "https://www.tiktok.com/@malihamehndi"
+  },
+  "cta3": {
+   "label": "Follow on Instagram",
+   "url": "https://www.instagram.com/malihamehndi/"
   },
   "facts": [
-   "12+ years of experience",
-   "100% natural henna",
-   "Arabic & Indian designs"
+   "New Jersey-based henna artist",
+   "Organic henna applications",
+   "On Instagram & TikTok"
   ],
   "image": {
    "src": "img/hero.jpg",
@@ -636,28 +665,28 @@ a.f-item:hover{background:var(--blush-2)}
    "alt": "Close-up of detailed henna on a palm",
    "pos": "50% 50%"
   },
-  "detailCaption": "Clean, crisp lines"
+  "detailCaption": "Fine detail work"
  },
  "pull": {
-  "label": "From Maliha’s Instagram.",
-  "text": "Slowing down is the secret to *clean and crisp mehndi lines.*",
-  "rootsScript": "Chicago.",
-  "roots": "Patience and precision always pay off. Bespoke Arabic and Indian mehndi for brides, celebrations and individual appointments."
+  "label": "Bespoke organic henna.",
+  "text": "Intricate bridal mehndi, Eid designs, glitter henna and *custom favors.*",
+  "rootsScript": "New Jersey.",
+  "roots": "Bespoke organic henna, beginner tutorials and custom henna-inspired favors."
  },
  "about": {
-  "label": "Meet Your Mehndi Artist",
+  "label": "Meet Your Henna Artist",
   "heading": "Hi, I’m *Maliha*",
-  "sub": "Henna artist based in Chicago, Illinois.",
+  "sub": "Henna artist based in New Jersey.",
   "paragraphs": [
-   "Maliha is a Chicago-based henna artist with over 12 years of experience creating beautiful henna using 100% natural henna. She specializes in Arabic and Indian designs, from simple and elegant to intricate, detailed, and unique.",
-   "From bridal mehndi to party henna, individual appointments, and hourly event bookings, every design is created around your occasion and personal style.",
-   "12+ years of experience · 100% natural henna · Arabic and Indian designs · Bridal, party, hourly, and individual services"
+   "Maliha is a New Jersey-based henna artist known for intricate bridal designs, Eid henna, glitter henna, and custom henna-inspired creations.",
+   "Alongside client work, she shares beginner-friendly tutorials, application tips, and henna education with her community on Instagram and TikTok.",
+   "New Jersey-based henna artist · Organic henna applications · Intricate bridal designs · Eid and celebration henna · Glitter henna · Custom henna-inspired favors · Active on Instagram and TikTok"
   ],
   "signature": "Maliha",
   "link": "How your day unfolds",
   "portrait": {
    "src": "img/portrait.jpg",
-   "alt": "Maliha, henna artist based in Chicago, Illinois"
+   "alt": "Maliha, henna artist based in New Jersey"
   },
   "atWork": {
    "src": "img/at-work.jpg",
@@ -723,42 +752,7 @@ a.f-item:hover{background:var(--blush-2)}
    }
   ]
  },
- "reels": {
-  "label": "Instagram",
-  "heading": "Latest on *Instagram.*",
-  "cta": {
-   "label": "Follow @malihamehndi",
-   "url": "https://www.instagram.com/malihamehndi/"
-  },
-  "text": "Mehndi work and updates from @malihamehndi.",
-  "note": "The reel plays here on the live site.",
-  "items": [
-   {
-    "src": "img/reel1.jpg",
-    "alt": "Placeholder for a reel",
-    "title": "[Placeholder: reel]",
-    "duration": ""
-   },
-   {
-    "src": "img/reel2.jpg",
-    "alt": "Placeholder for a reel",
-    "title": "[Placeholder: reel]",
-    "duration": ""
-   },
-   {
-    "src": "img/reel3.jpg",
-    "alt": "Placeholder for a post",
-    "title": "[Placeholder: post]",
-    "duration": ""
-   },
-   {
-    "src": "img/reel4.jpg",
-    "alt": "Placeholder for a reel",
-    "title": "[Placeholder: reel]",
-    "duration": ""
-   }
-  ]
- },
+ "reels": null,
  "testimonials": {
   "label": "Reviews",
   "photo": {
@@ -790,9 +784,9 @@ a.f-item:hover{background:var(--blush-2)}
   ]
  },
  "work": {
-  "label": "Henna work",
-  "heading": "The work, *up close.*",
-  "text": "Arabic and Indian mehndi. [Photo selection to confirm with Maliha]",
+  "label": "Henna gallery",
+  "heading": "The henna *gallery.*",
+  "text": "Bridal mehndi, Eid henna, glitter henna and custom designs. [Photo selection to confirm with Maliha]",
   "moreLabel": "",
   "moreUrl": "",
   "items": [
@@ -800,49 +794,49 @@ a.f-item:hover{background:var(--blush-2)}
     "src": "img/look1.jpg",
     "alt": "A hand with floral henna, a gold ring and bangle, resting on a mauve sleeve above grass",
     "pos": "45% 35%",
-    "tag": "Mehndi",
-    "title": "Floral hand design, deep stain"
+    "tag": "Custom design",
+    "title": "Floral hand design"
    },
    {
     "src": "img/look2.jpg",
     "alt": "Two palms with detailed henna on a wooden table",
     "pos": "50% 45%",
-    "tag": "Mehndi",
+    "tag": "Custom design",
     "title": "Detailed palms"
    },
    {
     "src": "img/look3.jpg",
     "alt": "Hands with detailed henna against a yellow embroidered outfit",
     "pos": "50% 45%",
-    "tag": "Mehndi",
+    "tag": "Custom design",
     "title": "Lace-style backs of hands"
    },
    {
     "src": "img/look4.jpg",
     "alt": "A bride’s hands with henna resting on a red embroidered outfit",
     "pos": "50% 45%",
-    "tag": "Bridal",
+    "tag": "Bridal mehndi",
     "title": "Hands against bridal red"
    },
    {
     "src": "img/look5.jpg",
-    "alt": "Hands and feet with henna on a wooden floor",
+    "alt": "Placeholder for an Eid henna photo",
     "pos": "50% 55%",
-    "tag": "Mehndi",
-    "title": "Hands and feet"
+    "tag": "Eid henna",
+    "title": "[Photo to come]"
    },
    {
     "src": "img/look6.jpg",
-    "alt": "Close view of lace-style henna on two hands",
+    "alt": "Placeholder for a glitter henna photo",
     "pos": "50% 45%",
-    "tag": "Mehndi",
-    "title": "Fine bands and florals"
+    "tag": "Glitter henna",
+    "title": "[Photo to come]"
    },
    {
     "src": "img/look7.jpg",
     "alt": "Feet with swirling floral henna designs",
     "pos": "50% 50%",
-    "tag": "Mehndi",
+    "tag": "Custom design",
     "title": "Swirling feet designs"
    }
   ]
@@ -857,29 +851,29 @@ a.f-item:hover{background:var(--blush-2)}
  "booking": {
   "label": "Contact",
   "heading": "Book your *mehndi.*",
-  "intro": "Send a DM on Instagram with your event date, location and occasion. Bridal, party, hourly and individual henna services are available.",
+  "intro": "Send a DM on Instagram with your event date, location and occasion.",
   "facts": [
    "Enquire by Instagram DM",
-   "Chicago, Illinois, USA",
-   "Bridal · Party · Hourly · Individual",
+   "New Jersey, USA",
+   "Instagram & TikTok @malihamehndi",
    "Pricing on enquiry"
   ],
   "services": [
    {
-    "id": "bridal-party-enquiries",
-    "title": "Bridal & party enquiries",
+    "id": "henna-enquiries",
+    "title": "Henna enquiries",
     "text": "By Instagram DM",
     "src": "img/svc1.jpg",
     "alt": "A bride’s hands with henna resting on a red embroidered outfit",
     "quote": "Share your date, location and occasion."
    },
    {
-    "id": "individual-hourly-enquiries",
-    "title": "Individual & hourly enquiries",
+    "id": "favor-enquiries",
+    "title": "Favor enquiries",
     "text": "By Instagram DM",
-    "src": "img/svc3.jpg",
-    "alt": "A hand with floral henna above grass",
-    "quote": "Tell Maliha what you have in mind."
+    "src": "img/favcookies.jpg",
+    "alt": "Hand-shaped cookies decorated with henna-style designs",
+    "quote": "Ask about design options, quantities and timelines."
    }
   ],
   "thanksWord": "Thank you",
@@ -892,16 +886,20 @@ a.f-item:hover{background:var(--blush-2)}
     "url": "https://www.instagram.com/malihamehndi/"
    },
    {
-    "label": "Follow @malihamehndi",
+    "label": "Watch on TikTok",
+    "url": "https://www.tiktok.com/@malihamehndi"
+   },
+   {
+    "label": "Follow on Instagram",
     "url": "https://www.instagram.com/malihamehndi/"
    }
   ]
  },
  "footer": {
   "studio": [
-   "Chicago, Illinois, USA",
-   "Bridal · Party · Hourly · Individual",
-   "Instagram DM @malihamehndi"
+   "New Jersey, USA",
+   "Instagram & TikTok @malihamehndi",
+   "Bookings by Instagram DM"
   ],
   "credit": "Demo site · concept by Codzo"
  },
@@ -914,123 +912,189 @@ a.f-item:hover{background:var(--blush-2)}
    "url": "https://www.instagram.com/malihamehndi/"
   }
  ],
- "spotlight": {
-  "label": "A thoughtful detail",
-  "navLabel": "Cones",
-  "heading": "Personalized *Mehndi Cones*",
-  "text": "Personalized mehndi cones featuring the bride and groom’s names can be a thoughtful detail for weddings and celebrations.",
-  "ctas": [
-   {
-    "label": "DM to Enquire",
-    "url": "https://www.instagram.com/malihamehndi/"
-   }
-  ],
-  "cards": [
-   {
-    "title": "Availability & pricing",
-    "text": "Ask about availability and price.",
-    "status": "[CONFIRM WITH CLIENT]"
-   },
-   {
-    "title": "Flavors & ingredients",
-    "text": "Ask about options and what goes into them.",
-    "status": "[CONFIRM WITH CLIENT]"
-   },
-   {
-    "title": "Order timelines",
-    "text": "Ask how far ahead to order.",
-    "status": "[CONFIRM WITH CLIENT]"
-   }
-  ],
-  "image": {
-   "src": "img/spot.jpg",
-   "alt": "Two palms with detailed henna on a wooden table"
-  }
- },
- "servicesSec": [
+ "spotlight": [
   {
-   "label": "Signature approach",
-   "navLabel": "Approach",
-   "heading": "The signature *approach.*",
-   "text": "",
-   "items": [
+   "label": "Learn. Create. Grow.",
+   "navLabel": "Tutorials",
+   "heading": "Henna Tutorials *& Tips*",
+   "text": "From building patterns with basic lines, dots, and leaves to real-time cone rolling and aftercare tips, Maliha shares beginner-friendly henna education with her community.",
+   "ctas": [
     {
-     "title": "12+ years of artistry",
-     "text": "More than 12 years of henna experience.",
-     "status": ""
+     "label": "Watch on TikTok",
+     "url": "https://www.tiktok.com/@malihamehndi"
     },
     {
-     "title": "100% natural henna",
-     "text": "Maliha uses 100% natural henna.",
-     "status": ""
-    },
-    {
-     "title": "Arabic & Indian designs",
-     "text": "Designs from simple and elegant to intricate, detailed and unique.",
-     "status": ""
-    },
-    {
-     "title": "Clean, crisp lines",
-     "text": "Linework with attention to every detail.",
-     "status": ""
-    },
-    {
-     "title": "Patience and precision",
-     "text": "Slowing down is part of the craft.",
-     "status": ""
-    },
-    {
-     "title": "Made for the occasion",
-     "text": "Bespoke designs created around your event and personal style.",
-     "status": ""
+     "label": "Follow on Instagram",
+     "url": "https://www.instagram.com/malihamehndi/"
     }
-   ]
+   ],
+   "cards": [
+    {
+     "title": "Beginner patterns",
+     "text": "Beginner henna patterns."
+    },
+    {
+     "title": "Lines, dots & leaves",
+     "text": "Building designs with lines, dots, and leaves."
+    },
+    {
+     "title": "Cone rolling",
+     "text": "Real-time cone rolling."
+    },
+    {
+     "title": "Aftercare tips",
+     "text": "Henna aftercare tips, shared with her community."
+    }
+   ],
+   "image": {
+    "src": "img/spot.jpg",
+    "alt": "Two palms with detailed henna on a wooden table"
+   }
   },
   {
-   "label": "Services",
-   "navLabel": "Services",
-   "heading": "Henna *services.*",
-   "text": "Please send a DM on Instagram to discuss availability, design preferences, location, and booking details.",
-   "items": [
+   "label": "A Personal Touch",
+   "navLabel": "Favors",
+   "heading": "Custom Henna *Favors*",
+   "text": "Personalized mehndi-themed favors for weddings, graduations, and special celebrations.",
+   "text2": "Please send a DM to discuss availability, design options, quantities, and timelines.",
+   "ctas": [
     {
-     "title": "Bridal Henna",
-     "text": "Bespoke bridal mehndi for weddings and pre-wedding celebrations, with Arabic and Indian-inspired design options.",
-     "status": "",
-     "image": {
-      "src": "img/svc1.jpg",
-      "alt": "A bride’s hands with henna resting on a red embroidered outfit"
-     }
-    },
-    {
-     "title": "Party Henna",
-     "text": "Henna for birthdays, celebrations, cultural events, festivals and gatherings.",
-     "status": "",
-     "image": {
-      "src": "img/svc2.jpg",
-      "alt": "Hands with detailed henna against a yellow embroidered outfit"
-     }
-    },
-    {
-     "title": "Individual Appointments",
-     "text": "One-to-one henna appointments for custom designs and personal occasions.",
-     "status": "",
-     "image": {
-      "src": "img/svc3.jpg",
-      "alt": "A hand with floral henna above grass"
-     }
-    },
-    {
-     "title": "Hourly Henna",
-     "text": "Henna booked by the hour for events and celebrations. Hourly rate, minimum booking, travel fee and guest capacity:",
-     "status": "[CONFIRM WITH CLIENT]",
-     "image": {
-      "src": "img/svc4.jpg",
-      "alt": "Hands and feet with henna"
-     }
+     "label": "DM to Enquire",
+     "url": "https://www.instagram.com/malihamehndi/"
     }
-   ]
+   ],
+   "cards": [
+    {
+     "title": "Decorated sugar cookies",
+     "text": "Mehndi-themed cookies for your celebration."
+    },
+    {
+     "title": "Custom-labelled henna cones",
+     "text": "Henna cones with personalized labels."
+    }
+   ],
+   "image": {
+    "src": "img/favour.jpg",
+    "alt": "Hand-shaped cookies decorated with henna-style designs"
+   }
   }
  ],
+ "social": {
+  "label": "Social",
+  "navLabel": "Social",
+  "heading": "Follow *along.*",
+  "text": "Henna on Instagram and TikTok, from @malihamehndi.",
+  "platforms": [
+   {
+    "name": "Instagram",
+    "handle": "@malihamehndi",
+    "url": "https://www.instagram.com/malihamehndi/",
+    "cta": "Follow on Instagram",
+    "themes": "Bridal mehndi, glitter henna, Eid designs, tutorials and aftercare.",
+    "cards": [
+     "[Placeholder: Reel]",
+     "[Placeholder: post]",
+     "[Placeholder: Reel]"
+    ]
+   },
+   {
+    "name": "TikTok",
+    "handle": "@malihamehndi",
+    "url": "https://www.tiktok.com/@malihamehndi",
+    "cta": "Follow on TikTok",
+    "themes": "Short-form tutorials, application videos and henna education.",
+    "cards": [
+     "[Placeholder: video]",
+     "[Placeholder: video]",
+     "[Placeholder: video]"
+    ]
+   }
+  ]
+ },
+ "servicesSec": {
+  "label": "Services",
+  "navLabel": "Services",
+  "heading": "Henna *services.*",
+  "text": "Please send a DM on Instagram to discuss availability, design preferences, location, and booking details.",
+  "items": [
+   {
+    "title": "Bridal Henna",
+    "text": "Intricate, personalized bridal mehndi designed around your style, celebration, and vision.",
+    "status": "",
+    "image": {
+     "src": "img/svc1.jpg",
+     "alt": "A bride’s hands with henna resting on a red embroidered outfit"
+    }
+   },
+   {
+    "title": "Eid & Celebration Henna",
+    "text": "Beautiful henna for Eid, festivals, birthdays, gatherings, and special occasions.",
+    "status": "",
+    "image": {
+     "src": "img/svc2.jpg",
+     "alt": "Hands with detailed henna against a yellow embroidered outfit"
+    }
+   },
+   {
+    "title": "Glitter Henna",
+    "text": "Add a little sparkle to your look with glitter henna, perfect for celebrations and events. Availability, colors, pricing and event suitability:",
+    "status": "[CONFIRM WITH CLIENT]",
+    "image": {
+     "src": "img/glitter.jpg",
+     "alt": "Placeholder for a glitter henna photo"
+    }
+   },
+   {
+    "title": "Custom Henna Favors",
+    "text": "Personalized mehndi-themed favors for weddings, graduations, and special celebrations.",
+    "status": "",
+    "image": {
+     "src": "img/favcookies.jpg",
+     "alt": "Hand-shaped cookies decorated with henna-style designs"
+    }
+   }
+  ]
+ },
+ "gallery2": {
+  "label": "Favors & Tutorials",
+  "navLabel": "Highlights",
+  "heading": "Favors & *tutorials.*",
+  "text": "Henna cones, decorated cookies, tutorial stills and TikTok highlights.",
+  "items": [
+   {
+    "image": {
+     "src": "img/favcones.jpg",
+     "alt": "Henna cones with orange labels"
+    },
+    "title": "Mehndi cones",
+    "tag": "Favors"
+   },
+   {
+    "image": {
+     "src": "img/favcookies.jpg",
+     "alt": "Hand-shaped cookies decorated with henna-style designs"
+    },
+    "title": "Decorated sugar cookies",
+    "tag": "Favors"
+   },
+   {
+    "image": {
+     "src": "img/tutorial.jpg",
+     "alt": "Placeholder for a tutorial still"
+    },
+    "title": "[Tutorial still to come]",
+    "tag": "Tutorials"
+   },
+   {
+    "image": {
+     "src": "img/tiktok.jpg",
+     "alt": "Placeholder for a TikTok highlight"
+    },
+    "title": "[TikTok highlight to come]",
+    "tag": "TikTok"
+   }
+  ]
+ },
  "faq": {
   "label": "FAQ",
   "navLabel": "FAQ",
@@ -1039,35 +1103,31 @@ a.f-item:hover{background:var(--blush-2)}
   "items": [
    {
     "q": "Where is Maliha based?",
-    "a": "Maliha is based in Chicago, Illinois."
+    "a": "Maliha is a henna artist based in New Jersey."
    },
    {
     "q": "Do you offer bridal henna?",
-    "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+    "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
    },
    {
-    "q": "Do you offer party henna?",
-    "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+    "q": "Do you offer Eid henna?",
+    "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
    },
    {
-    "q": "Do you offer individual appointments?",
-    "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+    "q": "Do you offer glitter henna?",
+    "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
    },
    {
-    "q": "Do you offer hourly henna for events?",
-    "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services. Please send a DM to discuss your event."
+    "q": "Do you offer custom henna favors?",
+    "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
    },
    {
-    "q": "What henna do you use?",
-    "a": "Maliha uses 100% natural henna."
-   },
-   {
-    "q": "Can designs be customized?",
+    "q": "Can henna designs be customized?",
     "a": "Yes — designs can be tailored to your style, event, and preferences."
    },
    {
-    "q": "Do you offer personalized mehndi cones?",
-    "a": "Please send a DM on Instagram to ask about personalized mehndi cones. [CONFIRM WITH CLIENT]"
+    "q": "Do you share henna tutorials?",
+    "a": "Yes — Maliha shares beginner-friendly henna tutorials, application tips, and aftercare guidance on Instagram and TikTok."
    },
    {
     "q": "How do I book?",
@@ -1127,7 +1187,7 @@ if (S.meta && S.meta.description){ var m = document.createElement('meta'); m.nam
 /* ---------- sections ---------- */
 var B = S.brand, P = S.person, H = S.hero, PL = S.pull, A = S.about, J = S.journey, R = S.reels, W = S.testimonials, K = S.work, G = S.guides, BK = S.booking, F = S.footer || {};
 var CL = S.clients, FT = S.featured, V = S.videos, INFO = S.info;
-var SVS = [].concat(S.servicesSec || []), SV = SVS[0], SP = S.spotlight, FQ = S.faq, GL2 = S.gallery2;   // optional: services cards, a highlighted spotlight section, FAQ   // optional: selected clients, press features, video testimonials
+var SVS = [].concat(S.servicesSec || []), SV = SVS[0], SPS = [].concat(S.spotlight || []), FQ = S.faq, GL2 = S.gallery2, SO = S.social;   // optional: services cards, a highlighted spotlight section, FAQ   // optional: selected clients, press features, video testimonials
 var IG = P.instagram && P.instagram.url ? P.instagram : null;
 var igLink = function(cls, label){ return '<a class="'+cls+'" href="'+esc(IG.url)+'" target="_blank" rel="noopener">'+label+'</a>'; };
 var U = S.ui || {};
@@ -1147,14 +1207,14 @@ var initials = function(n){ return String(n).replace(/[^A-Za-zÀ-ɏ ]/g,'').spli
 
 var nav = '<a class="skip" href="#main">'+esc(u('skip','Skip to content'))+'</a>'+
  '<header class="nav" id="nav"><a class="brand'+(B.logo?' has-logo':'')+'" href="#top" aria-label="'+esc(B.name)+', back to top">'+brand+'</a>'+
- '<nav aria-label="Primary"><a href="#about">'+esc(u('aboutNav',P.first))+'</a>'+SVS.map(function(x,i){ return '<a href="#services'+(i ? '-'+(i+1) : '')+'">'+esc(x.navLabel||x.label)+'</a>'; }).join('')+(SP ? '<a href="#spot">'+esc(SP.navLabel||SP.label)+'</a>' : '')+'<a href="#journey">'+esc(J.navLabel||'Your journey')+'</a>'+(R ? '<a href="#reels">'+esc(R.label)+'</a>' : '')+(CL ? '<a href="#clients">'+esc(CL.navLabel||CL.label)+'</a>' : '')+(FT ? '<a href="#featured">'+esc(FT.navLabel||FT.label)+'</a>' : '')+(V ? '<a href="#voices">'+esc(V.navLabel||V.label)+'</a>' : '')+'<a href="#words">'+esc(W.label)+'</a><a href="#work">'+esc(K.label)+'</a>'+(GL2 ? '<a href="#gallery2">'+esc(GL2.navLabel||GL2.label)+'</a>' : '')+(INFO ? '<a href="#info">'+esc(INFO.navLabel||INFO.label)+'</a>' : '')+(FQ ? '<a href="#faq">'+esc(FQ.navLabel||FQ.label)+'</a>' : '')+'</nav>'+
+ '<nav aria-label="Primary"><a href="#about">'+esc(u('aboutNav',P.first))+'</a>'+SVS.map(function(x,i){ return '<a href="#services'+(i ? '-'+(i+1) : '')+'">'+esc(x.navLabel||x.label)+'</a>'; }).join('')+SPS.map(function(x,i){ return '<a href="#spot'+(i ? '-'+(i+1) : '')+'">'+esc(x.navLabel||x.label)+'</a>'; }).join('')+'<a href="#journey">'+esc(J.navLabel||'Your journey')+'</a>'+(R ? '<a href="#reels">'+esc(R.label)+'</a>' : '')+(SO ? '<a href="#social">'+esc(SO.navLabel||SO.label)+'</a>' : '')+(CL ? '<a href="#clients">'+esc(CL.navLabel||CL.label)+'</a>' : '')+(FT ? '<a href="#featured">'+esc(FT.navLabel||FT.label)+'</a>' : '')+(V ? '<a href="#voices">'+esc(V.navLabel||V.label)+'</a>' : '')+'<a href="#words">'+esc(W.label)+'</a><a href="#work">'+esc(K.label)+'</a>'+(GL2 ? '<a href="#gallery2">'+esc(GL2.navLabel||GL2.label)+'</a>' : '')+(INFO ? '<a href="#info">'+esc(INFO.navLabel||INFO.label)+'</a>' : '')+(FQ ? '<a href="#faq">'+esc(FQ.navLabel||FQ.label)+'</a>' : '')+'</nav>'+
  '<a class="btn btn-sm" href="'+esc(ctaHref)+'"'+(isExt(ctaHref)?' target="_blank" rel="noopener"':'')+'><i class="dot"></i><span>'+esc(cta)+'</span></a></header>';
 
 var hero = '<section class="hero" id="top"><div class="wrap hero-grid"><div class="hero-copy z">'+
  '<p class="eyebrow" data-fade>'+esc(H.eyebrow)+'</p>'+
  '<h1 data-blur>'+(H.greetingScript ? '<span class="script">'+esc(H.greetingScript)+'</span> ' : '')+md(H.greeting)+'</h1>'+
  '<p class="lead" data-fade style="--d:500ms">'+esc(H.lead)+'</p>'+
- '<div class="cta-row" data-fade style="--d:700ms">'+aBtn(ctaHref, cta)+(H.cta2 ? aLink(H.cta2) : (IG ? igLink('link', esc(IG.cta || ('DM @'+IG.handle+' on Instagram'))) : '<a class="link" href="#work">'+esc(H.secondary||'See the work')+'</a>'))+'</div>'+
+ '<div class="cta-row" data-fade style="--d:700ms">'+aBtn(ctaHref, cta)+(H.cta3 ? aLink(H.cta2)+aLink(H.cta3) : H.cta2 ? aLink(H.cta2) : (IG ? igLink('link', esc(IG.cta || ('DM @'+IG.handle+' on Instagram'))) : '<a class="link" href="#work">'+esc(H.secondary||'See the work')+'</a>'))+'</div>'+
  '<p class="meta" data-fade style="--d:900ms">'+(H.facts||[]).map(function(x){ return '<span>'+esc(x)+'</span>'; }).join('')+'</p></div>'+
  '<div class="hero-art z"><svg class="bot" data-bot="hero" aria-hidden="true"></svg>'+
  '<figure class="arch-wrap hero-arch" data-reveal><div class="arch">'+img(H.image,' fetchpriority="high"')+'</div></figure>'+
@@ -1180,10 +1240,10 @@ var about = '<section class="uno blush" id="about"><i class="rp" data-rib=".93" 
 var services = SVS.map(function(SV, si){ return !SV.items || !SV.items.length ? '' : '<section class="svcs" id="services'+(si ? '-'+(si+1) : '')+'"><div class="wrap">'+secHead(SV)+'<div class="sv-grid z'+(SV.items.length===4?' two':'')+'">'+
  SV.items.map(function(x,i){ return '<article class="sv-card" data-fade style="--d:'+(i%3*110)+'ms">'+(x.image ? '<div class="sv-img">'+img(x.image)+'</div>' : '')+'<div class="sv-body"><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p>'+(x.status ? '<p class="sv-status">'+phTxt(x.status)+'</p>' : '')+'</div></article>'; }).join('')+'</div></div></section>'; }).join('');
 
-var spot = !SP ? '' : '<section class="spot" id="spot"><div class="wrap spot-grid"><div class="spot-art z"><figure class="arch-wrap" data-reveal><div class="arch">'+img(SP.image)+'</div></figure></div>'+
+var spot = SPS.map(function(SP, pi){ return '<section class="spot" id="spot'+(pi ? '-'+(pi+1) : '')+'"><div class="wrap spot-grid"><div class="spot-art z"><figure class="arch-wrap" data-reveal><div class="arch">'+img(SP.image)+'</div></figure></div>'+
  '<div class="spot-copy z">'+chap(SP.label)+'<h2 data-blur>'+md(SP.heading)+'</h2><p class="spot-lead" data-fade>'+esc(SP.text)+'</p>'+(SP.text2 ? '<p class="spot-text" data-fade>'+esc(SP.text2)+'</p>' : '')+
- '<div class="spot-cards">'+(SP.cards||[]).map(function(c,i){ return '<div class="spot-card" data-fade style="--d:'+(i*100)+'ms"><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p>'+(c.status ? '<p class="sv-status">'+phTxt(c.status)+'</p>' : '')+'</div>'; }).join('')+'</div>'+
- '<div class="cta-row" data-fade>'+(SP.ctas||[]).map(function(c,i){ return aBtn(c.url, c.label, i ? 'btn btn-ghost' : 'btn'); }).join('')+'</div></div></div></section>';
+ '<div class="spot-cards'+((SP.cards||[]).length===4||(SP.cards||[]).length===2?' two':'')+'">'+(SP.cards||[]).map(function(c,i){ return '<div class="spot-card" data-fade style="--d:'+(i*100)+'ms"><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p>'+(c.status ? '<p class="sv-status">'+phTxt(c.status)+'</p>' : '')+'</div>'; }).join('')+'</div>'+
+ '<div class="cta-row" data-fade>'+(SP.ctas||[]).map(function(c,i){ return aBtn(c.url, c.label, i ? 'btn btn-ghost' : 'btn'); }).join('')+'</div></div></div></section>'; }).join('');
 
 var n = J.steps.length;
 var journey = '<section class="journey" id="journey" aria-label="'+esc(J.heading.replace(/\*/g,''))+'" style="--jh:'+(n*100+40)+'vh">'+
@@ -1207,6 +1267,10 @@ var reels = !R || !R.items || !R.items.length ? '' : '<section class="reels" id=
    '<figcaption><b>'+esc(r.title)+'</b><span>'+esc(r.duration||'')+'</span></figcaption></figure>'; }).join('')+'</div></div></section>';
 
 /* optional sections: selected clients, featured in, video testimonials (each only renders when its lead has data) */
+var social = !SO || !SO.platforms || !SO.platforms.length ? '' : '<section class="social blush" id="social"><div class="wrap">'+secHead(SO)+'<div class="so-grid z">'+
+ SO.platforms.map(function(p,i){ return '<div class="so-col" data-fade style="--d:'+(i*120)+'ms"><h3>'+esc(p.name)+'</h3><p class="so-handle">'+esc(p.handle)+'</p><p class="so-text">'+esc(p.themes)+'</p><div class="so-cards">'+
+   (p.cards||[]).map(function(c){ return '<div class="so-card"><span aria-hidden="true">'+PLAY+'</span><b>'+phTxt(c)+'</b></div>'; }).join('')+'</div>'+aBtn(p.url, p.cta, 'btn')+'</div>'; }).join('')+'</div></div></section>';
+
 var clients = !CL || !CL.items || !CL.items.length ? '' : (function(){
   var hasImg = CL.items.some(function(c){ return c.image; });
   var body = hasImg
@@ -1290,7 +1354,7 @@ var foot = '<footer class="foot"><svg class="bot in" data-bot="sprig" aria-hidde
 
 var sticky = !S.sticky || !S.sticky.length ? '' : '<div class="sticky-cta" role="group" aria-label="'+esc(u('stickyLabel','Contact'))+'">'+S.sticky.map(function(c,i){ return aBtn(c.url, c.label, i ? 'btn btn-ghost' : 'btn'); }).join('')+'</div>';
 document.body.insertAdjacentHTML('afterbegin', nav+'<main id="main"><svg id="ribbon" aria-hidden="true" focusable="false"><path class="band" id="ribBand"/><path class="edge" id="ribEdge"/><path class="edge2" id="ribEdge2"/></svg>'+
-  hero+pull+about+services+spot+journey+reels+clients+featured+voices+words+work+gal2+info+faq+guides+book+'</main>'+foot+sticky+'<canvas id="petals" aria-hidden="true"></canvas>');
+  hero+pull+about+services+spot+journey+reels+social+clients+featured+voices+words+work+gal2+info+faq+guides+book+'</main>'+foot+sticky+'<canvas id="petals" aria-hidden="true"></canvas>');
 
 /* ===================== effects ===================== */
 var RM = document.documentElement.classList.contains('rm');

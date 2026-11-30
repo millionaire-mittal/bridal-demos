@@ -114,9 +114,8 @@ def images_needed(lead: dict) -> list[str]:
         need += [f"reel{i}.jpg" for i in range(1, len(reels["items"]) + 1)]
     need += [f"guide{i}.jpg" for i in range(1, len(lead.get("guides") or []) + 1)]
     need += [s["image"] for s in lead["booking"]["services"] if s.get("image")]
-    sp = lead.get("spotlight")
-    if sp and sp.get("image"):
-        need.append(sp["image"])
+    sp = lead.get("spotlight") or []
+    need += [x["image"] for x in (sp if isinstance(sp, list) else [sp]) if x.get("image")]
     ss = lead.get("services_section") or {}
     for blk in (ss if isinstance(ss, list) else [ss]):
         need += [x["image"] for x in blk.get("items", []) if x.get("image")]
@@ -342,6 +341,7 @@ def site_config(lead: dict) -> dict:
             "eyebrow": h.get("eyebrow") or f"Bridal hair by {first}  ·  " + ", ".join(x for x in (lead.get("area"), lead["city"]) if x),
             "greetingScript": greet[0], "greeting": greet[1], "lead": h["lead"], "secondary": lb.get("secondary", "See the work"),
             **({"cta2": h["cta2"]} if h.get("cta2") else {}),
+            **({"cta3": h["cta3"]} if h.get("cta3") else {}),
             "facts": h["facts"], "image": img("hero.jpg", f"A bride styled by {first}"),
             "detail": img("detail.jpg", "A close-up of a bridal hair detail"), "detailCaption": h["detail_caption"],
         },
@@ -420,10 +420,16 @@ def site_config(lead: dict) -> dict:
         cfg["ui"] = lead["ui"]
     if lead.get("sticky"):
         cfg["sticky"] = lead["sticky"]
+    def spotlight_block(sp):
+        out = {k: sp[k] for k in ("label", "navLabel", "heading", "text", "text2", "ctas", "cards") if k in sp}
+        out["image"] = img(sp["image"], sp.get("alt", sp["heading"]))
+        return out
+
     sp = lead.get("spotlight")
-    if sp:
-        cfg["spotlight"] = {k: sp[k] for k in ("label", "navLabel", "heading", "text", "text2", "ctas", "cards") if k in sp}
-        cfg["spotlight"]["image"] = img(sp["image"], sp.get("alt", sp["heading"]))
+    if sp:   # one highlight section, or a list of them
+        cfg["spotlight"] = [spotlight_block(x) for x in sp] if isinstance(sp, list) else spotlight_block(sp)
+    if lead.get("social"):
+        cfg["social"] = lead["social"]
     def services_block(ss):
         return {"label": ss.get("label", "Services"), "navLabel": ss.get("navLabel", ss.get("label", "Services")),
                 "heading": ss.get("heading", "Services"), "text": ss.get("text", ""),

@@ -4113,8 +4113,8 @@
       "MEHNDI"
     ],
     "first_name": "Maliha",
-    "city": "Chicago",
-    "area": "Illinois",
+    "city": "New Jersey",
+    "area": "USA",
     "instagram": {
       "url": "https://www.instagram.com/malihamehndi/",
       "handle": "malihamehndi",
@@ -4122,7 +4122,8 @@
       "button": "DM to Book"
     },
     "socials": {
-      "instagram": "https://www.instagram.com/malihamehndi/"
+      "instagram": "https://www.instagram.com/malihamehndi/",
+      "tiktok": "https://www.tiktok.com/@malihamehndi"
     },
     "language": "english",
     "html_lang": "en-US",
@@ -4143,18 +4144,17 @@
       "silk": "#E9D5B9",
       "silkEdge": "#C4A477"
     },
-    "title": "Bridal, Party & Individual Henna in Chicago | Maliha’s Mehndi",
-    "description": "Maliha’s Mehndi creates bespoke Arabic and Indian henna designs in Chicago using 100% natural henna. Bridal, party, hourly, and individual appointments available. DM to book.",
+    "title": "Bridal, Eid & Custom Henna in New Jersey | Maliha’s Mehndi",
+    "description": "Maliha’s Mehndi creates intricate bridal henna, Eid designs, glitter henna and custom henna-inspired favors in New Jersey. Follow on Instagram and TikTok or DM to book.",
     "cta": "DM to Book",
     "cta_url": "https://www.instagram.com/malihamehndi/",
     "labels": {
-      "about": "Meet Your Mehndi Artist",
+      "about": "Meet Your Henna Artist",
       "journey": "Booking experience",
       "journey_nav": "Booking",
       "words": "Reviews",
-      "work": "Henna work",
+      "work": "Henna gallery",
       "more": "",
-      "reels": "Instagram",
       "review_suffix": ""
     },
     "ui": {
@@ -4168,131 +4168,134 @@
     ],
     "hero": {
       "greeting": [
-        "Bespoke",
-        "Mehndi for Your Celebration"
+        "Intricate",
+        "Henna for Every Celebration"
       ],
-      "eyebrow": "Henna Artist — Chicago, Illinois",
-      "lead": "Arabic and Indian henna artistry for brides, parties, and individual appointments — crafted with natural henna and over 12 years of experience.",
+      "eyebrow": "Henna Artist — New Jersey",
+      "lead": "Bespoke bridal mehndi, Eid henna, glitter henna and custom henna-inspired favors — created by Maliha in New Jersey.",
       "facts": [
-        "12+ years of experience",
-        "100% natural henna",
-        "Arabic & Indian designs"
+        "New Jersey-based henna artist",
+        "Organic henna applications",
+        "On Instagram & TikTok"
       ],
-      "detail_caption": "Clean, crisp lines",
+      "detail_caption": "Fine detail work",
       "cta2": {
-        "label": "View Henna Work",
-        "url": "#work"
+        "label": "Watch on TikTok",
+        "url": "https://www.tiktok.com/@malihamehndi"
+      },
+      "cta3": {
+        "label": "Follow on Instagram",
+        "url": "https://www.instagram.com/malihamehndi/"
       }
     },
     "pull": {
-      "label": "From Maliha’s Instagram.",
-      "text": "Slowing down is the secret to *clean and crisp mehndi lines.*",
-      "roots_word": "Chicago.",
-      "roots": "Patience and precision always pay off. Bespoke Arabic and Indian mehndi for brides, celebrations and individual appointments."
+      "label": "Bespoke organic henna.",
+      "text": "Intricate bridal mehndi, Eid designs, glitter henna and *custom favors.*",
+      "roots_word": "New Jersey.",
+      "roots": "Bespoke organic henna, beginner tutorials and custom henna-inspired favors."
     },
     "about": {
       "heading": "Hi, I’m *Maliha*",
-      "sub": "Henna artist based in Chicago, Illinois.",
+      "sub": "Henna artist based in New Jersey.",
       "paragraphs": [
-        "Maliha is a Chicago-based henna artist with over 12 years of experience creating beautiful henna using 100% natural henna. She specializes in Arabic and Indian designs, from simple and elegant to intricate, detailed, and unique.",
-        "From bridal mehndi to party henna, individual appointments, and hourly event bookings, every design is created around your occasion and personal style.",
-        "12+ years of experience · 100% natural henna · Arabic and Indian designs · Bridal, party, hourly, and individual services"
+        "Maliha is a New Jersey-based henna artist known for intricate bridal designs, Eid henna, glitter henna, and custom henna-inspired creations.",
+        "Alongside client work, she shares beginner-friendly tutorials, application tips, and henna education with her community on Instagram and TikTok.",
+        "New Jersey-based henna artist · Organic henna applications · Intricate bridal designs · Eid and celebration henna · Glitter henna · Custom henna-inspired favors · Active on Instagram and TikTok"
       ],
       "signature": "Maliha"
     },
-    "services_section": [
+    "services_section": {
+      "label": "Services",
+      "navLabel": "Services",
+      "heading": "Henna *services.*",
+      "text": "Please send a DM on Instagram to discuss availability, design preferences, location, and booking details.",
+      "items": [
+        {
+          "title": "Bridal Henna",
+          "text": "Intricate, personalized bridal mehndi designed around your style, celebration, and vision.",
+          "image": "svc1.jpg"
+        },
+        {
+          "title": "Eid & Celebration Henna",
+          "text": "Beautiful henna for Eid, festivals, birthdays, gatherings, and special occasions.",
+          "image": "svc2.jpg"
+        },
+        {
+          "title": "Glitter Henna",
+          "text": "Add a little sparkle to your look with glitter henna, perfect for celebrations and events. Availability, colors, pricing and event suitability:",
+          "image": "glitter.jpg",
+          "status": "[CONFIRM WITH CLIENT]"
+        },
+        {
+          "title": "Custom Henna Favors",
+          "text": "Personalized mehndi-themed favors for weddings, graduations, and special celebrations.",
+          "image": "favcookies.jpg"
+        }
+      ]
+    },
+    "spotlight": [
       {
-        "label": "Signature approach",
-        "navLabel": "Approach",
-        "heading": "The signature *approach.*",
-        "items": [
+        "label": "Learn. Create. Grow.",
+        "navLabel": "Tutorials",
+        "heading": "Henna Tutorials *& Tips*",
+        "text": "From building patterns with basic lines, dots, and leaves to real-time cone rolling and aftercare tips, Maliha shares beginner-friendly henna education with her community.",
+        "image": "spot.jpg",
+        "alt": "Two palms with detailed henna on a wooden table",
+        "cards": [
           {
-            "title": "12+ years of artistry",
-            "text": "More than 12 years of henna experience."
+            "title": "Beginner patterns",
+            "text": "Beginner henna patterns."
           },
           {
-            "title": "100% natural henna",
-            "text": "Maliha uses 100% natural henna."
+            "title": "Lines, dots & leaves",
+            "text": "Building designs with lines, dots, and leaves."
           },
           {
-            "title": "Arabic & Indian designs",
-            "text": "Designs from simple and elegant to intricate, detailed and unique."
+            "title": "Cone rolling",
+            "text": "Real-time cone rolling."
           },
           {
-            "title": "Clean, crisp lines",
-            "text": "Linework with attention to every detail."
+            "title": "Aftercare tips",
+            "text": "Henna aftercare tips, shared with her community."
+          }
+        ],
+        "ctas": [
+          {
+            "label": "Watch on TikTok",
+            "url": "https://www.tiktok.com/@malihamehndi"
           },
           {
-            "title": "Patience and precision",
-            "text": "Slowing down is part of the craft."
-          },
-          {
-            "title": "Made for the occasion",
-            "text": "Bespoke designs created around your event and personal style."
+            "label": "Follow on Instagram",
+            "url": "https://www.instagram.com/malihamehndi/"
           }
         ]
       },
       {
-        "label": "Services",
-        "navLabel": "Services",
-        "heading": "Henna *services.*",
-        "text": "Please send a DM on Instagram to discuss availability, design preferences, location, and booking details.",
-        "items": [
+        "label": "A Personal Touch",
+        "navLabel": "Favors",
+        "heading": "Custom Henna *Favors*",
+        "text": "Personalized mehndi-themed favors for weddings, graduations, and special celebrations.",
+        "text2": "Please send a DM to discuss availability, design options, quantities, and timelines.",
+        "image": "favour.jpg",
+        "alt": "Hand-shaped cookies decorated with henna-style designs",
+        "cards": [
           {
-            "title": "Bridal Henna",
-            "text": "Bespoke bridal mehndi for weddings and pre-wedding celebrations, with Arabic and Indian-inspired design options.",
-            "image": "svc1.jpg"
+            "title": "Decorated sugar cookies",
+            "text": "Mehndi-themed cookies for your celebration."
           },
           {
-            "title": "Party Henna",
-            "text": "Henna for birthdays, celebrations, cultural events, festivals and gatherings.",
-            "image": "svc2.jpg"
-          },
+            "title": "Custom-labelled henna cones",
+            "text": "Henna cones with personalized labels."
+          }
+        ],
+        "ctas": [
           {
-            "title": "Individual Appointments",
-            "text": "One-to-one henna appointments for custom designs and personal occasions.",
-            "image": "svc3.jpg"
-          },
-          {
-            "title": "Hourly Henna",
-            "text": "Henna booked by the hour for events and celebrations. Hourly rate, minimum booking, travel fee and guest capacity:",
-            "image": "svc4.jpg",
-            "status": "[CONFIRM WITH CLIENT]"
+            "label": "DM to Enquire",
+            "url": "https://www.instagram.com/malihamehndi/"
           }
         ]
       }
     ],
-    "spotlight": {
-      "label": "A thoughtful detail",
-      "navLabel": "Cones",
-      "heading": "Personalized *Mehndi Cones*",
-      "text": "Personalized mehndi cones featuring the bride and groom’s names can be a thoughtful detail for weddings and celebrations.",
-      "image": "spot.jpg",
-      "alt": "Two palms with detailed henna on a wooden table",
-      "cards": [
-        {
-          "title": "Availability & pricing",
-          "text": "Ask about availability and price.",
-          "status": "[CONFIRM WITH CLIENT]"
-        },
-        {
-          "title": "Flavors & ingredients",
-          "text": "Ask about options and what goes into them.",
-          "status": "[CONFIRM WITH CLIENT]"
-        },
-        {
-          "title": "Order timelines",
-          "text": "Ask how far ahead to order.",
-          "status": "[CONFIRM WITH CLIENT]"
-        }
-      ],
-      "ctas": [
-        {
-          "label": "DM to Enquire",
-          "url": "https://www.instagram.com/malihamehndi/"
-        }
-      ]
-    },
     "journey_heading": "From first message *to your henna.*",
     "journey": [
       {
@@ -4320,29 +4323,6 @@
         "text": "Your henna, created around your occasion and personal style. [CONFIRM WITH CLIENT]"
       }
     ],
-    "reels": {
-      "heading": "Latest on *Instagram.*",
-      "text": "Mehndi work and updates from @malihamehndi.",
-      "note": "The reel plays here on the live site.",
-      "cta": {
-        "label": "Follow @malihamehndi",
-        "url": "https://www.instagram.com/malihamehndi/"
-      },
-      "items": [
-        {
-          "title": "[Placeholder: reel]"
-        },
-        {
-          "title": "[Placeholder: reel]"
-        },
-        {
-          "title": "[Placeholder: post]"
-        },
-        {
-          "title": "[Placeholder: reel]"
-        }
-      ]
-    },
     "reviews": [
       {
         "text": "Client review",
@@ -4360,35 +4340,35 @@
         "placeholder": true
       }
     ],
-    "looks_heading": "The work, *up close.*",
-    "looks_text": "Arabic and Indian mehndi. [Photo selection to confirm with Maliha]",
+    "looks_heading": "The henna *gallery.*",
+    "looks_text": "Bridal mehndi, Eid henna, glitter henna and custom designs. [Photo selection to confirm with Maliha]",
     "looks": [
       {
-        "tag": "Mehndi",
-        "title": "Floral hand design, deep stain"
+        "tag": "Custom design",
+        "title": "Floral hand design"
       },
       {
-        "tag": "Mehndi",
+        "tag": "Custom design",
         "title": "Detailed palms"
       },
       {
-        "tag": "Mehndi",
+        "tag": "Custom design",
         "title": "Lace-style backs of hands"
       },
       {
-        "tag": "Bridal",
+        "tag": "Bridal mehndi",
         "title": "Hands against bridal red"
       },
       {
-        "tag": "Mehndi",
-        "title": "Hands and feet"
+        "tag": "Eid henna",
+        "title": "[Photo to come]"
       },
       {
-        "tag": "Mehndi",
-        "title": "Fine bands and florals"
+        "tag": "Glitter henna",
+        "title": "[Photo to come]"
       },
       {
-        "tag": "Mehndi",
+        "tag": "Custom design",
         "title": "Swirling feet designs"
       }
     ],
@@ -4399,35 +4379,31 @@
       "items": [
         {
           "q": "Where is Maliha based?",
-          "a": "Maliha is based in Chicago, Illinois."
+          "a": "Maliha is a henna artist based in New Jersey."
         },
         {
           "q": "Do you offer bridal henna?",
-          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+          "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
         },
         {
-          "q": "Do you offer party henna?",
-          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+          "q": "Do you offer Eid henna?",
+          "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
         },
         {
-          "q": "Do you offer individual appointments?",
-          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services."
+          "q": "Do you offer glitter henna?",
+          "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
         },
         {
-          "q": "Do you offer hourly henna for events?",
-          "a": "Yes — Maliha offers bridal, party, hourly, and individual henna services. Please send a DM to discuss your event."
+          "q": "Do you offer custom henna favors?",
+          "a": "Yes — Maliha offers bespoke bridal henna, Eid henna, glitter henna, and custom henna-inspired favors."
         },
         {
-          "q": "What henna do you use?",
-          "a": "Maliha uses 100% natural henna."
-        },
-        {
-          "q": "Can designs be customized?",
+          "q": "Can henna designs be customized?",
           "a": "Yes — designs can be tailored to your style, event, and preferences."
         },
         {
-          "q": "Do you offer personalized mehndi cones?",
-          "a": "Please send a DM on Instagram to ask about personalized mehndi cones. [CONFIRM WITH CLIENT]"
+          "q": "Do you share henna tutorials?",
+          "a": "Yes — Maliha shares beginner-friendly henna tutorials, application tips, and aftercare guidance on Instagram and TikTok."
         },
         {
           "q": "How do I book?",
@@ -4446,7 +4422,7 @@
     "booking": {
       "label": "Contact",
       "heading": "Book your *mehndi.*",
-      "intro": "Send a DM on Instagram with your event date, location and occasion. Bridal, party, hourly and individual henna services are available.",
+      "intro": "Send a DM on Instagram with your event date, location and occasion.",
       "no_form": true,
       "ctas": [
         {
@@ -4454,35 +4430,39 @@
           "url": "https://www.instagram.com/malihamehndi/"
         },
         {
-          "label": "Follow @malihamehndi",
+          "label": "Watch on TikTok",
+          "url": "https://www.tiktok.com/@malihamehndi"
+        },
+        {
+          "label": "Follow on Instagram",
           "url": "https://www.instagram.com/malihamehndi/"
         }
       ],
       "facts": [
         "Enquire by Instagram DM",
-        "Chicago, Illinois, USA",
-        "Bridal · Party · Hourly · Individual",
+        "New Jersey, USA",
+        "Instagram & TikTok @malihamehndi",
         "Pricing on enquiry"
       ],
       "services": [
         {
-          "title": "Bridal & party enquiries",
+          "title": "Henna enquiries",
           "text": "By Instagram DM",
           "image": "svc1.jpg",
           "quote": "Share your date, location and occasion."
         },
         {
-          "title": "Individual & hourly enquiries",
+          "title": "Favor enquiries",
           "text": "By Instagram DM",
-          "image": "svc3.jpg",
-          "quote": "Tell Maliha what you have in mind."
+          "image": "favcookies.jpg",
+          "quote": "Ask about design options, quantities and timelines."
         }
       ]
     },
     "studio_lines": [
-      "Chicago, Illinois, USA",
-      "Bridal · Party · Hourly · Individual",
-      "Instagram DM @malihamehndi"
+      "New Jersey, USA",
+      "Instagram & TikTok @malihamehndi",
+      "Bookings by Instagram DM"
     ],
     "positions": {
       "hero": "45% 35%",
@@ -4504,7 +4484,7 @@
     "alts": {
       "hero": "A hand with floral henna, a gold ring and bangle, resting on a mauve sleeve above grass",
       "detail": "Close-up of detailed henna on a palm",
-      "portrait": "Maliha, henna artist based in Chicago, Illinois",
+      "portrait": "Maliha, henna artist based in New Jersey",
       "at-work": "Placeholder for a photo of Maliha applying henna",
       "party": "Hands with detailed henna against a yellow embroidered outfit",
       "party-2": "Hands and feet with henna on a wooden floor",
@@ -4516,18 +4496,79 @@
       "look2": "Two palms with detailed henna on a wooden table",
       "look3": "Hands with detailed henna against a yellow embroidered outfit",
       "look4": "A bride’s hands with henna resting on a red embroidered outfit",
-      "look5": "Hands and feet with henna on a wooden floor",
-      "look6": "Close view of lace-style henna on two hands",
+      "look5": "Placeholder for an Eid henna photo",
+      "look6": "Placeholder for a glitter henna photo",
       "look7": "Feet with swirling floral henna designs",
       "svc1": "A bride’s hands with henna resting on a red embroidered outfit",
       "svc2": "Hands with detailed henna against a yellow embroidered outfit",
       "svc3": "A hand with floral henna above grass",
-      "svc4": "Hands and feet with henna",
       "spot": "Two palms with detailed henna on a wooden table",
-      "reel1": "Placeholder for a reel",
-      "reel2": "Placeholder for a reel",
-      "reel3": "Placeholder for a post",
-      "reel4": "Placeholder for a reel"
+      "glitter": "Placeholder for a glitter henna photo",
+      "favcones": "Henna cones with orange labels",
+      "favcookies": "Hand-shaped cookies decorated with henna-style designs",
+      "favour": "Hand-shaped cookies decorated with henna-style designs",
+      "tutorial": "Placeholder for a tutorial still",
+      "tiktok": "Placeholder for a TikTok highlight"
+    },
+    "social": {
+      "label": "Social",
+      "navLabel": "Social",
+      "heading": "Follow *along.*",
+      "text": "Henna on Instagram and TikTok, from @malihamehndi.",
+      "platforms": [
+        {
+          "name": "Instagram",
+          "handle": "@malihamehndi",
+          "url": "https://www.instagram.com/malihamehndi/",
+          "cta": "Follow on Instagram",
+          "themes": "Bridal mehndi, glitter henna, Eid designs, tutorials and aftercare.",
+          "cards": [
+            "[Placeholder: Reel]",
+            "[Placeholder: post]",
+            "[Placeholder: Reel]"
+          ]
+        },
+        {
+          "name": "TikTok",
+          "handle": "@malihamehndi",
+          "url": "https://www.tiktok.com/@malihamehndi",
+          "cta": "Follow on TikTok",
+          "themes": "Short-form tutorials, application videos and henna education.",
+          "cards": [
+            "[Placeholder: video]",
+            "[Placeholder: video]",
+            "[Placeholder: video]"
+          ]
+        }
+      ]
+    },
+    "gallery2": {
+      "label": "Favors & Tutorials",
+      "navLabel": "Highlights",
+      "heading": "Favors & *tutorials.*",
+      "text": "Henna cones, decorated cookies, tutorial stills and TikTok highlights.",
+      "items": [
+        {
+          "image": "favcones.jpg",
+          "title": "Mehndi cones",
+          "tag": "Favors"
+        },
+        {
+          "image": "favcookies.jpg",
+          "title": "Decorated sugar cookies",
+          "tag": "Favors"
+        },
+        {
+          "image": "tutorial.jpg",
+          "title": "[Tutorial still to come]",
+          "tag": "Tutorials"
+        },
+        {
+          "image": "tiktok.jpg",
+          "title": "[TikTok highlight to come]",
+          "tag": "TikTok"
+        }
+      ]
     }
   }
 ]

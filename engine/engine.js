@@ -40,7 +40,7 @@ if (S.meta && S.meta.description){ var m = document.createElement('meta'); m.nam
 /* ---------- sections ---------- */
 var B = S.brand, P = S.person, H = S.hero, PL = S.pull, A = S.about, J = S.journey, R = S.reels, W = S.testimonials, K = S.work, G = S.guides, BK = S.booking, F = S.footer || {};
 var CL = S.clients, FT = S.featured, V = S.videos, INFO = S.info;
-var SVS = [].concat(S.servicesSec || []), SV = SVS[0], SP = S.spotlight, FQ = S.faq, GL2 = S.gallery2;   // optional: services cards, a highlighted spotlight section, FAQ   // optional: selected clients, press features, video testimonials
+var SVS = [].concat(S.servicesSec || []), SV = SVS[0], SPS = [].concat(S.spotlight || []), FQ = S.faq, GL2 = S.gallery2, SO = S.social;   // optional: services cards, a highlighted spotlight section, FAQ   // optional: selected clients, press features, video testimonials
 var IG = P.instagram && P.instagram.url ? P.instagram : null;
 var igLink = function(cls, label){ return '<a class="'+cls+'" href="'+esc(IG.url)+'" target="_blank" rel="noopener">'+label+'</a>'; };
 var U = S.ui || {};
@@ -60,14 +60,14 @@ var initials = function(n){ return String(n).replace(/[^A-Za-zÀ-ɏ ]/g,'').spli
 
 var nav = '<a class="skip" href="#main">'+esc(u('skip','Skip to content'))+'</a>'+
  '<header class="nav" id="nav"><a class="brand'+(B.logo?' has-logo':'')+'" href="#top" aria-label="'+esc(B.name)+', back to top">'+brand+'</a>'+
- '<nav aria-label="Primary"><a href="#about">'+esc(u('aboutNav',P.first))+'</a>'+SVS.map(function(x,i){ return '<a href="#services'+(i ? '-'+(i+1) : '')+'">'+esc(x.navLabel||x.label)+'</a>'; }).join('')+(SP ? '<a href="#spot">'+esc(SP.navLabel||SP.label)+'</a>' : '')+'<a href="#journey">'+esc(J.navLabel||'Your journey')+'</a>'+(R ? '<a href="#reels">'+esc(R.label)+'</a>' : '')+(CL ? '<a href="#clients">'+esc(CL.navLabel||CL.label)+'</a>' : '')+(FT ? '<a href="#featured">'+esc(FT.navLabel||FT.label)+'</a>' : '')+(V ? '<a href="#voices">'+esc(V.navLabel||V.label)+'</a>' : '')+'<a href="#words">'+esc(W.label)+'</a><a href="#work">'+esc(K.label)+'</a>'+(GL2 ? '<a href="#gallery2">'+esc(GL2.navLabel||GL2.label)+'</a>' : '')+(INFO ? '<a href="#info">'+esc(INFO.navLabel||INFO.label)+'</a>' : '')+(FQ ? '<a href="#faq">'+esc(FQ.navLabel||FQ.label)+'</a>' : '')+'</nav>'+
+ '<nav aria-label="Primary"><a href="#about">'+esc(u('aboutNav',P.first))+'</a>'+SVS.map(function(x,i){ return '<a href="#services'+(i ? '-'+(i+1) : '')+'">'+esc(x.navLabel||x.label)+'</a>'; }).join('')+SPS.map(function(x,i){ return '<a href="#spot'+(i ? '-'+(i+1) : '')+'">'+esc(x.navLabel||x.label)+'</a>'; }).join('')+'<a href="#journey">'+esc(J.navLabel||'Your journey')+'</a>'+(R ? '<a href="#reels">'+esc(R.label)+'</a>' : '')+(SO ? '<a href="#social">'+esc(SO.navLabel||SO.label)+'</a>' : '')+(CL ? '<a href="#clients">'+esc(CL.navLabel||CL.label)+'</a>' : '')+(FT ? '<a href="#featured">'+esc(FT.navLabel||FT.label)+'</a>' : '')+(V ? '<a href="#voices">'+esc(V.navLabel||V.label)+'</a>' : '')+'<a href="#words">'+esc(W.label)+'</a><a href="#work">'+esc(K.label)+'</a>'+(GL2 ? '<a href="#gallery2">'+esc(GL2.navLabel||GL2.label)+'</a>' : '')+(INFO ? '<a href="#info">'+esc(INFO.navLabel||INFO.label)+'</a>' : '')+(FQ ? '<a href="#faq">'+esc(FQ.navLabel||FQ.label)+'</a>' : '')+'</nav>'+
  '<a class="btn btn-sm" href="'+esc(ctaHref)+'"'+(isExt(ctaHref)?' target="_blank" rel="noopener"':'')+'><i class="dot"></i><span>'+esc(cta)+'</span></a></header>';
 
 var hero = '<section class="hero" id="top"><div class="wrap hero-grid"><div class="hero-copy z">'+
  '<p class="eyebrow" data-fade>'+esc(H.eyebrow)+'</p>'+
  '<h1 data-blur>'+(H.greetingScript ? '<span class="script">'+esc(H.greetingScript)+'</span> ' : '')+md(H.greeting)+'</h1>'+
  '<p class="lead" data-fade style="--d:500ms">'+esc(H.lead)+'</p>'+
- '<div class="cta-row" data-fade style="--d:700ms">'+aBtn(ctaHref, cta)+(H.cta2 ? aLink(H.cta2) : (IG ? igLink('link', esc(IG.cta || ('DM @'+IG.handle+' on Instagram'))) : '<a class="link" href="#work">'+esc(H.secondary||'See the work')+'</a>'))+'</div>'+
+ '<div class="cta-row" data-fade style="--d:700ms">'+aBtn(ctaHref, cta)+(H.cta3 ? aLink(H.cta2)+aLink(H.cta3) : H.cta2 ? aLink(H.cta2) : (IG ? igLink('link', esc(IG.cta || ('DM @'+IG.handle+' on Instagram'))) : '<a class="link" href="#work">'+esc(H.secondary||'See the work')+'</a>'))+'</div>'+
  '<p class="meta" data-fade style="--d:900ms">'+(H.facts||[]).map(function(x){ return '<span>'+esc(x)+'</span>'; }).join('')+'</p></div>'+
  '<div class="hero-art z"><svg class="bot" data-bot="hero" aria-hidden="true"></svg>'+
  '<figure class="arch-wrap hero-arch" data-reveal><div class="arch">'+img(H.image,' fetchpriority="high"')+'</div></figure>'+
@@ -93,10 +93,10 @@ var about = '<section class="uno blush" id="about"><i class="rp" data-rib=".93" 
 var services = SVS.map(function(SV, si){ return !SV.items || !SV.items.length ? '' : '<section class="svcs" id="services'+(si ? '-'+(si+1) : '')+'"><div class="wrap">'+secHead(SV)+'<div class="sv-grid z'+(SV.items.length===4?' two':'')+'">'+
  SV.items.map(function(x,i){ return '<article class="sv-card" data-fade style="--d:'+(i%3*110)+'ms">'+(x.image ? '<div class="sv-img">'+img(x.image)+'</div>' : '')+'<div class="sv-body"><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p>'+(x.status ? '<p class="sv-status">'+phTxt(x.status)+'</p>' : '')+'</div></article>'; }).join('')+'</div></div></section>'; }).join('');
 
-var spot = !SP ? '' : '<section class="spot" id="spot"><div class="wrap spot-grid"><div class="spot-art z"><figure class="arch-wrap" data-reveal><div class="arch">'+img(SP.image)+'</div></figure></div>'+
+var spot = SPS.map(function(SP, pi){ return '<section class="spot" id="spot'+(pi ? '-'+(pi+1) : '')+'"><div class="wrap spot-grid"><div class="spot-art z"><figure class="arch-wrap" data-reveal><div class="arch">'+img(SP.image)+'</div></figure></div>'+
  '<div class="spot-copy z">'+chap(SP.label)+'<h2 data-blur>'+md(SP.heading)+'</h2><p class="spot-lead" data-fade>'+esc(SP.text)+'</p>'+(SP.text2 ? '<p class="spot-text" data-fade>'+esc(SP.text2)+'</p>' : '')+
- '<div class="spot-cards">'+(SP.cards||[]).map(function(c,i){ return '<div class="spot-card" data-fade style="--d:'+(i*100)+'ms"><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p>'+(c.status ? '<p class="sv-status">'+phTxt(c.status)+'</p>' : '')+'</div>'; }).join('')+'</div>'+
- '<div class="cta-row" data-fade>'+(SP.ctas||[]).map(function(c,i){ return aBtn(c.url, c.label, i ? 'btn btn-ghost' : 'btn'); }).join('')+'</div></div></div></section>';
+ '<div class="spot-cards'+((SP.cards||[]).length===4||(SP.cards||[]).length===2?' two':'')+'">'+(SP.cards||[]).map(function(c,i){ return '<div class="spot-card" data-fade style="--d:'+(i*100)+'ms"><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p>'+(c.status ? '<p class="sv-status">'+phTxt(c.status)+'</p>' : '')+'</div>'; }).join('')+'</div>'+
+ '<div class="cta-row" data-fade>'+(SP.ctas||[]).map(function(c,i){ return aBtn(c.url, c.label, i ? 'btn btn-ghost' : 'btn'); }).join('')+'</div></div></div></section>'; }).join('');
 
 var n = J.steps.length;
 var journey = '<section class="journey" id="journey" aria-label="'+esc(J.heading.replace(/\*/g,''))+'" style="--jh:'+(n*100+40)+'vh">'+
@@ -120,6 +120,10 @@ var reels = !R || !R.items || !R.items.length ? '' : '<section class="reels" id=
    '<figcaption><b>'+esc(r.title)+'</b><span>'+esc(r.duration||'')+'</span></figcaption></figure>'; }).join('')+'</div></div></section>';
 
 /* optional sections: selected clients, featured in, video testimonials (each only renders when its lead has data) */
+var social = !SO || !SO.platforms || !SO.platforms.length ? '' : '<section class="social blush" id="social"><div class="wrap">'+secHead(SO)+'<div class="so-grid z">'+
+ SO.platforms.map(function(p,i){ return '<div class="so-col" data-fade style="--d:'+(i*120)+'ms"><h3>'+esc(p.name)+'</h3><p class="so-handle">'+esc(p.handle)+'</p><p class="so-text">'+esc(p.themes)+'</p><div class="so-cards">'+
+   (p.cards||[]).map(function(c){ return '<div class="so-card"><span aria-hidden="true">'+PLAY+'</span><b>'+phTxt(c)+'</b></div>'; }).join('')+'</div>'+aBtn(p.url, p.cta, 'btn')+'</div>'; }).join('')+'</div></div></section>';
+
 var clients = !CL || !CL.items || !CL.items.length ? '' : (function(){
   var hasImg = CL.items.some(function(c){ return c.image; });
   var body = hasImg
@@ -203,7 +207,7 @@ var foot = '<footer class="foot"><svg class="bot in" data-bot="sprig" aria-hidde
 
 var sticky = !S.sticky || !S.sticky.length ? '' : '<div class="sticky-cta" role="group" aria-label="'+esc(u('stickyLabel','Contact'))+'">'+S.sticky.map(function(c,i){ return aBtn(c.url, c.label, i ? 'btn btn-ghost' : 'btn'); }).join('')+'</div>';
 document.body.insertAdjacentHTML('afterbegin', nav+'<main id="main"><svg id="ribbon" aria-hidden="true" focusable="false"><path class="band" id="ribBand"/><path class="edge" id="ribEdge"/><path class="edge2" id="ribEdge2"/></svg>'+
-  hero+pull+about+services+spot+journey+reels+clients+featured+voices+words+work+gal2+info+faq+guides+book+'</main>'+foot+sticky+'<canvas id="petals" aria-hidden="true"></canvas>');
+  hero+pull+about+services+spot+journey+reels+social+clients+featured+voices+words+work+gal2+info+faq+guides+book+'</main>'+foot+sticky+'<canvas id="petals" aria-hidden="true"></canvas>');
 
 /* ===================== effects ===================== */
 var RM = document.documentElement.classList.contains('rm');

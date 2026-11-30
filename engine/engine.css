@@ -435,6 +435,20 @@ a.f-item:hover{background:var(--blush-2)}
 .spot .btn-ghost .dot::after{background:var(--ivory)}
 .spot .btn-ghost:hover,.spot .btn-ghost:focus-visible{color:var(--ink)}
 .spot .cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.spot + .spot{border-top:1px solid rgba(255,255,255,.18)}
+.spot-cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero .cta-row{flex-wrap:wrap}
+.social{padding:120px 0}
+.so-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.so-col{background:var(--blush-2);padding:34px 32px 36px}
+.so-col h3{font-size:30px;line-height:1.15}
+.so-handle{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin:6px 0 14px}
+.so-text{color:var(--taupe);font-size:15.5px}
+.so-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 28px}
+.so-card{aspect-ratio:9/16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:10px;border:1px solid var(--sage);background:linear-gradient(160deg,var(--blush),var(--ivory))}
+.so-card svg{width:16px;height:16px;color:var(--peach)}
+.so-card b{font-weight:400;font-size:12px}
+.so-card .ph{white-space:normal;font-size:11px;line-height:1.5}
 .faq{padding:110px 0 120px}
 .faq-list{max-width:880px;border-top:1px solid var(--sage)}
 .faq-item{border-bottom:1px solid var(--sage)}
@@ -509,6 +523,10 @@ a.f-item:hover{background:var(--blush-2)}
   .svcs,.faq{padding:80px 0}
   .sv-grid{grid-template-columns:1fr 1fr;gap:16px}
   .i-grid.two{grid-template-columns:1fr}
+  .spot-cards.two{grid-template-columns:1fr}
+  .social{padding:80px 0}
+  .so-grid{grid-template-columns:1fr}
+  .so-col{padding:28px 20px}
   .sv-body{padding:18px 16px 22px}
   .sv-body h3{font-size:21px}
   .spot{padding:90px 0}
@@ -521,3 +539,6 @@ a.f-item:hover{background:var(--blush-2)}
 }
 @media (max-width:520px){ .sv-grid{grid-template-columns:1fr} }
 .nav nav a{white-space:nowrap}
+
+/* long menus: hide the links on mid-size screens so they never push the button off the page */
+@media (max-width:1280px){ .nav nav:has(a:nth-child(9)){display:none} }
